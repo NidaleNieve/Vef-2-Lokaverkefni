@@ -4,8 +4,8 @@
 Daníel, Kiara, Hörður
 <br>
 
-## [www.Gastroswipe.app](https://www.gastroswipe.app) 
-
+## [~~www.Gastroswipe.app~~](https://www.gastroswipe.app)
+Website not working currently
 <br>
 
 ==============
